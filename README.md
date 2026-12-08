@@ -95,7 +95,7 @@ try:
 except AddOnRequiredError as e:
     print(e)  # the server's message, with the link to add the Outrights add-on
 else:
-    odds = client.get_outright_odds(tournaments[0]["id"], ["DraftKings", "Betfair Exchange"])
+    odds = client.get_outright_odds(tournaments[0]["id"], ["FanDuel", "Betfair Exchange"])
     for bookmaker, markets in odds["bookmakers"].items():
         for market in markets:  # Winner, Top 5, Top 5 (Incl. Ties), ..., Make Cut
             favourite = market["odds"][0]
@@ -291,7 +291,7 @@ Full API documentation: [docs.odds-api.io](https://docs.odds-api.io).
 | The Odds API (v4) | Odds-API.io |
 |---|---|
 | Sport key such as `soccer_epl` | `sport="football"` plus `league="england-premier-league"` (`get_leagues`) |
-| `regions=us,uk` | `bookmakers=["DraftKings", "Bet365"]` by name (`get_bookmakers`) |
+| `regions=us,uk` | `bookmakers=["FanDuel", "Bet365"]` by name (`get_bookmakers`) |
 | `markets=h2h,spreads,totals` | `markets=["ML", "Spread", "Totals"]` (`get_markets`) |
 | `oddsFormat=decimal` | Prices are always decimal strings |
 | `/v4/sports/{sport}/odds` | `get_events(...)` then `get_odds_for_multiple_events(ids, ...)`, 10 events per call |

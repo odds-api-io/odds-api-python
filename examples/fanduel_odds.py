@@ -1,9 +1,9 @@
 """
-DraftKings NFL odds example.
+FanDuel NFL odds example.
 
-Guide: https://odds-api.io/sportsbooks/draftkings
+Guide: https://odds-api.io/sportsbooks/fanduel
 
-Lists the next NFL games DraftKings prices, then prints the moneyline,
+Lists the next NFL games FanDuel prices, then prints the moneyline,
 spread and total for ten of them, converted from decimal to American odds.
 """
 
@@ -14,7 +14,7 @@ from odds_api import OddsAPIClient
 API_KEY = os.getenv("ODDS_API_KEY", "your_api_key_here")
 
 # Bookmaker names are case-sensitive; use them as /bookmakers lists them
-BOOK = "DraftKings"
+BOOK = "FanDuel"
 
 
 def american(decimal):
