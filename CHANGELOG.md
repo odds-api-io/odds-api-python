@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.4 (2026-12-08)
+
+### Docs
+- Updated the bookmaker names used in the README and code examples.
+
 ## 1.3.3 (2026-11-26)
 
 ### Docs
