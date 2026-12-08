@@ -984,7 +984,7 @@ class OddsAPIClient:
         on exchanges); Make Cut runners carry ``yes``/``no``.
 
         Example:
-            >>> odds = client.get_outright_odds(1001, ["DraftKings", "Betfair Exchange"])
+            >>> odds = client.get_outright_odds(1001, ["FanDuel", "Betfair Exchange"])
         """
         check_max("bookmakers", bookmakers, MAX_BOOKMAKERS)
         params = build_params(id=outright_id, bookmakers=bookmakers)

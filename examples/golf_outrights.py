@@ -9,7 +9,7 @@ from odds_api import AddOnRequiredError, OddsAPIClient
 
 # Get an API key at https://odds-api.io/pricing
 API_KEY = os.getenv("ODDS_API_KEY", "your_api_key_here")
-BOOKMAKERS = ["DraftKings", "Betfair Exchange"]
+BOOKMAKERS = ["FanDuel", "Betfair Exchange"]
 
 
 def main():

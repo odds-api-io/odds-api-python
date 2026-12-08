@@ -130,7 +130,7 @@ async def test_add_on_error_keeps_message(api, client):
     message = "Outrights are a paid add-on. Add it in your dashboard: https://odds-api.io/dashboard/billing#outrights"
     api.add("GET", "outrights/odds", {"error": message}, status=403)
     with pytest.raises(AddOnRequiredError) as info:
-        await client.get_outright_odds(1, "DraftKings")
+        await client.get_outright_odds(1, "FanDuel")
     assert str(info.value) == message
     assert info.value.status_code == 403
 

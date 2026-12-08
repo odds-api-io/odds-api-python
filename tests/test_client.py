@@ -291,9 +291,9 @@ CASES = [
         {"sport": "golf", "league": "majors", "status": "pending,live"},
     ),
     (
-        lambda c: c.get_outright_odds(1001, ["DraftKings", "Betfair Exchange"]),
+        lambda c: c.get_outright_odds(1001, ["FanDuel", "Betfair Exchange"]),
         "outrights/odds",
-        {"id": "1001", "bookmakers": "DraftKings,Betfair Exchange"},
+        {"id": "1001", "bookmakers": "FanDuel,Betfair Exchange"},
     ),
     (lambda c: c.get_outright_results(1001), "outrights/results", {"id": "1001"}),
 ]
