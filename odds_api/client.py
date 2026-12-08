@@ -900,7 +900,7 @@ class OddsAPIClient:
             skip: Legs to skip, for paging
 
         Example:
-            >>> client.get_sgp_legs(61234567, "DraftKings", markets=["ML", "Totals"])
+            >>> client.get_sgp_legs(61234567, "BetRivers", markets=["ML", "Totals"])
         """
         params = build_params(
             eventId=event_id,
@@ -935,7 +935,7 @@ class OddsAPIClient:
         Example:
             >>> client.quote_sgp(
             ...     61234567,
-            ...     "DraftKings",
+            ...     "BetRivers",
             ...     [{"legId": "61234567|ML|||home"}, {"legId": "61234567|Totals|221.5||over"}],
             ... )["quotes"]
         """

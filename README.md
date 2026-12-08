@@ -126,7 +126,7 @@ Included in all paid plans. `get_sgp_bookmakers()` (`GET /v3/sgp/bookmakers`) re
 
 ```python
 event_id = 61234567
-listed = client.get_sgp_legs(event_id, ["DraftKings", "BetMGM"], markets=["ML", "Totals"])
+listed = client.get_sgp_legs(event_id, ["BetRivers", "BetMGM"], markets=["ML", "Totals"])
 # A bookmaker whose legs could not be checked says why; its legs all read eligible False.
 books = [b["bookmaker"] for b in listed["bookmakers"] if b["status"] == "ok"]
 
