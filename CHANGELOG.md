@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.3.5 (2026-12-11)
+
+### Docs
+- Bookmaker trademark notice in the README.
+
 ## 1.3.4 (2026-12-08)
 
 ### Docs
