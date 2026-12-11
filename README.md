@@ -319,6 +319,8 @@ Full API documentation: [docs.odds-api.io](https://docs.odds-api.io).
 
 MIT. See [LICENSE](LICENSE).
 
+Odds-API.io is an independent data service, not affiliated with, endorsed or sponsored by any bookmaker. Bookmaker names identify the source of the prices and belong to their owners.
+
 ## Citation
 
 If you use this package in research or a publication, please cite it. Citation metadata is in [CITATION.cff](CITATION.cff) (GitHub renders a "Cite this repository" button from it) and Zenodo metadata is in `.zenodo.json`.
